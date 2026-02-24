@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Universidad Academia Global - Formación académica de excelencia con más de 50 años de tradición educativa">
+    <title>Universidad Academia Global - Excelencia Académica</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="#" class="logo">
+                    <div class="logo-icon">AG</div>
+                    <div class="logo-text">
+                        <span class="logo-title">Academia Global</span>
+                        <span class="logo-subtitle">Universidad</span>
+                    </div>
+                </a>
+                <nav class="nav" id="nav">
+                    <ul class="nav-list">
+                        <li class="nav-item"><a href="#inicio" class="nav-link active">Inicio</a></li>
+                        <li class="nav-item"><a href="#nosotros" class="nav-link">Sobre Nosotros</a></li>
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link">Academia</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="#programas">Pregrado</a></li>
+                                <li><a href="#programas">Posgrado</a></li>
+                                <li><a href="#programas">Educación Continua</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a href="#admision" class="nav-link">Admisión</a></li>
+                        <li class="nav-item"><a href="#investigacion" class="nav-link">Investigación</a></li>
+                        <li class="nav-item"><a href="#vida-estudiantil" class="nav-link">Vida Estudiantil</a></li>
+                        <li class="nav-item"><a href="#noticias" class="nav-link">Noticias</a></li>
+                        <li class="nav-item"><a href="#contacto" class="nav-link">Contacto</a></li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <a href="#" class="btn btn-outline">Portal del Estudiante</a>
+                    <button class="mobile-toggle" id="mobile-toggle" aria-label="Menú">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="hero-background">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Construye Tu Futuro con Excelencia Académica</h1>
+                <p class="hero-subtitle">Únete a más de 25,000 estudiantes que han transformado sus vidas en Academia Global. Descarga nuestra guía de admisión 2025.</p>
+                <div class="hero-buttons">
+                    <a href="#admision" class="btn btn-primary btn-lg">Solicita Información</a>
+                    <a href="#programas" class="btn btn-gold btn-lg">Explorar Carreras</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">Años de tradición</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">25,000+</span>
+                        <span class="stat-label">Estudiantes activos</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">150+</span>
+                        <span class="stat-label">Programas académicos</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">95%</span>
+                        <span class="stat-label">Empleabilidad</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 14l9-5-9-5-9 5 9 5z"/>
+                            <path d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Excelencia Académica</h3>
+                    <p class="feature-text">Programas acreditados por los mejores organismos internacionales con docentes de reconocido prestigio.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M12 6v6l4 2"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Infraestructura Moderna</h3>
+                    <p class="feature-text">Campus equipado con tecnología de vanguardia, laboratorios especializados y espacios de innovación.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Red de Egresados</h3>
+                    <p class="feature-text">Más de 100,000 egresados en posiciones de liderazgo en las empresas más importantes del mundo.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <line x1="2" y1="12" x2="22" y2="12"/>
+                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Internacionalización</h3>
+                    <p class="feature-text">Convenios con universidades de más de 40 países para intercambios y dobles titulaciones.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="nosotros">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <span class="section-tag">Sobre Nosotros</span>
+                    <h2 class="section-title">Más de 50 Años Formando Líderes</h2>
+                    <p class="about-description">La Universidad Academia Global fue fundada en 1972 con la visión de transformar la educación superior en nuestra región. Desde entonces, hemos mantenido nuestro compromiso con la excelencia académica, la investigación innovadora y el desarrollo integral de nuestros estudiantes.</p>
+                    <p class="about-description">Nuestra misión es crear un ambiente de aprendizaje que fomente el pensamiento crítico, la creatividad y el liderazgo ético, preparando a nuestros estudiantes para enfrentar los desafíos del siglo XXI.</p>
+                    <div class="about-values">
+                        <div class="value">
+                            <h4>Misión</h4>
+                            <p>Proveer educación de calidad que forme profesionales competitivos con valores éticos y compromiso social.</p>
+                        </div>
+                        <div class="value">
+                            <h4>Visión</h4>
+                            <p>Ser una universidad líder a nivel nacional e internacional, reconocida por su excelencia académica e investigación.</p>
+                        </div>
+                    </div>
+                    <a href="#" class="btn btn-primary">Conoce Nuestra Historia</a>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                            <path d="M3 21h18M3 7v14M21 7v14M6 11h.01M6 15h.01M10 11h.01M10 15h.01M14 11h.01M14 15h.01M18 11h.01M18 15h.01M6 7l6-4 6 4"/>
+                        </svg>
+                        <span>Campus Principal</span>
+                    </div>
+                    <div class="about-badge">
+                        <span class="badge-number">50+</span>
+                        <span class="badge-text">Años de Historia</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section class="programs" id="programas">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Oferta Académica</span>
+                <h2 class="section-title">Explora Nuestras Carreras</h2>
+                <p class="section-subtitle">Descubre más de 150 programas diseñados para impulsar tu carrera profesional</p>
+            </div>
+            <div class="programs-filter">
+                <button class="filter-btn active" data-filter="all">Todas</button>
+                <button class="filter-btn" data-filter="ingenieria">Ingeniería</button>
+                <button class="filter-btn" data-filter="salud">Ciencias de la Salud</button>
+                <button class="filter-btn" data-filter="negocios">Negocios</button>
+                <button class="filter-btn" data-filter="humanidades">Humanidades</button>
+            </div>
+            <div class="programs-grid">
+                <div class="program-card" data-category="ingenieria">
+                    <div class="program-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="4" y="4" width="16" height="16" rx="2"/>
+                            <rect x="9" y="9" width="6" height="6"/>
+                            <line x1="9" y1="1" x2="9" y2="4"/>
+                            <line x1="15" y1="1" x2="15" y2="4"/>
+                            <line x1="9" y1="20" x2="9" y2="23"/>
+                            <line x1="15" y1="20" x2="15" y2="23"/>
+                        </svg>
+                    </div>
+                    <h3 class="program-title">Ingeniería de Sistemas</h3>
+                    <p class="program-faculty">Facultad de Ingeniería</p>
+                    <p class="program-duration">5 años • Presencial</p>
+                    <a href="#" class="program-link">Ver Plan de Estudios →</a>
+                </div>
+                <div class="program-card" data-category="ingenieria">
+                    <div class="program-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                            <path d="M2 17l10 5 10-5"/>
+                            <path d="M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3 class="program-title">Ingeniería Civil</h3>
+                    <p class="program-faculty">Facultad de Ingeniería</p>
+                    <p class="program-duration">5 años • Presencial</p>
+                    <a href="#" class="program-link">Ver Plan de Estudios →</a>
+                </div>
+                <div class="program-card" data-category="salud">
+                    <div class="program-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                        </svg>
+                    </div>
+                    <h3 class="program-title">Medicina</h3>
+                    <p class="program-faculty">Facultad de Ciencias de la Salud</p>
+                    <p class="program-duration">6 años • Presencial</p>
+                    <a href="#" class="program-link">Ver Plan de Estudios →</a>
+                </div>
+                <div class="program-card" data-category="salud">
+                    <div class="program-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z"/>
+                            <path d="M12 6v6l4 2"/>
+                        </svg>
+                    </div>
+                    <h3 class="program-title">Enfermería</h3>
+                    <p class="program-faculty">Facultad de Ciencias de la Salud</p>
+                    <p class="program-duration">4 años • Presencial</p>
+                    <a href="#" class="program-link">Ver Plan de Estudios →</a>
+                </div>
+                <div class="program-card" data-category="negocios">
+                    <div class="program-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="12" y1="1" x2="12" y2="23"/>
+                            <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                        </svg>
+                    </div>
+                    <h3 class="program-title">Administración de Empresas</h3>
+                    <p class="program-faculty">Facultad de Ciencias Económicas</p>
+                    <p class="program-duration">4 años • Presencial / Virtual</p>
+                    <a href="#" class="program-link">Ver Plan de Estudios →</a>
+                </div>
+                <div class="program-card" data-category="negocios">
+                    <div class="program-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                        </svg>
+                    </div>
+                    <h3 class="program-title">Contabilidad y Finanzas</h3>
+                    <p class="program-faculty">Facultad de Ciencias Económicas</p>
+                    <p class="program-duration">4 años • Presencial</p>
+                    <a href="#" class="program-link">Ver Plan de Estudios →</a>
+                </div>
+                <div class="program-card" data-category="humanidades">
+                    <div class="program-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+                            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+                        </svg>
+                    </div>
+                    <h3 class="program-title">Derecho</h3>
+                    <p class="program-faculty">Facultad de Derecho</p>
+                    <p class="program-duration">5 años • Presencial</p>
+                    <a href="#" class="program-link">Ver Plan de Estudios →</a>
+                </div>
+                <div class="program-card" data-category="humanidades">
+                    <div class="program-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <line x1="2" y1="12" x2="22" y2="12"/>
+                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                        </svg>
+                    </div>
+                    <h3 class="program-title">Relaciones Internacionales</h3>
+                    <p class="program-faculty">Facultad de Ciencias Sociales</p>
+                    <p class="program-duration">4 años • Presencial</p>
+                    <a href="#" class="program-link">Ver Plan de Estudios →</a>
+                </div>
+            </div>
+            <div class="programs-more">
+                <a href="#" class="btn btn-outline">Ver Todos los Programas</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admissions Section -->
+    <section class="admissions" id="admision">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Admisión</span>
+                <h2 class="section-title">Tu Camino Hacia la Universidad</h2>
+                <p class="section-subtitle">Sigue estos pasos para formar parte de nuestra comunidad académica</p>
+            </div>
+            <div class="admissions-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Completa el Formulario</h3>
+                        <p>Llena nuestra solicitud de admisión en línea con tus datos personales y académicos.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Entrega Documentación</h3>
+                        <p>Envía tus documentos académicos y identificación a través de nuestro portal.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Entrevista y Evaluación</h3>
+                        <p>Participa en nuestra entrevista virtual y presenta el examen de admisión.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Recibe tu Aceptación</h3>
+                        <p>Obtén tu carta de aceptación y completa el proceso de matrícula.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="admissions-info">
+                <div class="admissions-card">
+                    <h3>Fechas Importantes 2025</h3>
+                    <ul class="dates-list">
+                        <li><span class="date">15 Ene</span><span>Inicio de postulaciones</span></li>
+                        <li><span class="date">30 Mar</span><span>Deadline primer período</span></li>
+                        <li><span class="date">15 May</span><span>Examen de admisión</span></li>
+                        <li><span class="date">01 Jun</span><span>Resultados primera ronda</span></li>
+                        <li><span class="date">15 Jul</span><span>Inicio de clases</span></li>
+                    </ul>
+                </div>
+                <div class="admissions-card">
+                    <h3>Becas y Financiamiento</h3>
+                    <p>Ofrecemos múltiples opciones de financiamiento para que tu educación no tenga barreras:</p>
+                    <ul class="scholarships-list">
+                        <li>Beca Mérito Académico (hasta 100%)</li>
+                        <li>Beca Deportistas Destacados</li>
+                        <li>Beca de Necesidad Económica</li>
+                        <li>Convenios con empresas</li>
+                        <li>Financiamiento directo universitarios</li>
+                    </ul>
+                </div>
+                <div class="admissions-card cta-card">
+                    <h3>¿Necesitas más información?</h3>
+                    <p>Descarga nuestra guía de admisión completa con toda la información sobre carreras, costos y beneficios.</p>
+                    <a href="#" class="btn btn-gold">Descargar Guía PDF</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research Section -->
+    <section class="research" id="investigacion">
+        <div class="container">
+            <div class="section-header light">
+                <span class="section-tag">Investigación</span>
+                <h2 class="section-title">Innovación al Servicio de la Sociedad</h2>
+                <p class="section-subtitle">Nuestros centros de investigación generan conocimiento de impacto internacional</p>
+            </div>
+            <div class="research-grid">
+                <div class="research-card">
+                    <div class="research-image">
+                        <div class="image-placeholder small">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="research-content">
+                        <span class="research-category">Ingeniería</span>
+                        <h3>Centro de Innovación Tecnológica</h3>
+                        <p>Desarrollo de soluciones tecnológicas para la industria 4.0 y automatización inteligente.</p>
+                        <a href="#" class="research-link">Ver proyectos →</a>
+                    </div>
+                </div>
+                <div class="research-card">
+                    <div class="research-image">
+                        <div class="image-placeholder small">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                                <path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z"/>
+                                <path d="M12 6v6l4 2"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="research-content">
+                        <span class="research-category">Salud</span>
+                        <h3>Instituto de Investigaciones en Salud</h3>
+                        <p>Investigación biomédica y epidemiológica para mejorar la salud pública.</p>
+                        <a href="#" class="research-link">Ver proyectos →</a>
+                    </div>
+                </div>
+                <div class="research-card">
+                    <div class="research-image">
+                        <div class="image-placeholder small">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="research-content">
+                        <span class="research-category">Medio Ambiente</span>
+                        <h3>Centro de Desarrollo Sostenible</h3>
+                        <p>Investigación en energías renovables y conservación de ecosistemas.</p>
+                        <a href="#" class="research-link">Ver proyectos →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Student Life Section -->
+    <section class="student-life" id="vida-estudiantil">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Vida Estudiantil</span>
+                <h2 class="section-title">Más Que Una Universidad, Una Comunidad</h2>
+                <p class="section-subtitle">Vive una experiencia integral fuera del aula</p>
+            </div>
+            <div class="life-grid">
+                <div class="life-card">
+                    <div class="life-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+                            <line x1="9" y1="9" x2="9.01" y2="9"/>
+                            <line x1="15" y1="9" x2="15.01" y2="9"/>
+                        </svg>
+                    </div>
+                    <h3>Actividades Culturales</h3>
+                    <p>Teatro, música, danza, arte y literatura. Únete a nuestros grupos artísticos.</p>
+                </div>
+                <div class="life-card">
+                    <div class="life-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 8h1a4 4 0 0 1 0 8h-1"/>
+                            <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/>
+                            <line x1="6" y1="1" x2="6" y2="4"/>
+                            <line x1="10" y1="1" x2="10" y2="4"/>
+                            <line x1="14" y1="1" x2="14" y2="4"/>
+                        </svg>
+                    </div>
+                    <h3>Deportes</h3>
+                    <p>Instalaciones deportivas de primer nivel. Compite en nuestras ligas universitarias.</p>
+                </div>
+                <div class="life-card">
+                    <div class="life-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                        </svg>
+                    </div>
+                    <h3>Clubes y Sociedades</h3>
+                    <p>Más de 50 clubes estudiantiles. Encuentra tu pasión y conecta con otros.</p>
+                </div>
+                <div class="life-card">
+                    <div class="life-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                            <polyline points="9 22 9 12 15 12 15 22"/>
+                        </svg>
+                    </div>
+                    <h3>Residencias</h3>
+                    <p>Alojamiento cómodo y seguro para estudiantes de otras ciudades.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Section -->
+    <section class="news" id="noticias">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Noticias y Eventos</span>
+                <h2 class="section-title">Mantente Informado</h2>
+                <p class="section-subtitle">Últimas noticias y próximos eventos en Academia Global</p>
+            </div>
+            <div class="news-grid">
+                <article class="news-card featured">
+                    <div class="news-image">
+                        <div class="image-placeholder medium">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                                <circle cx="8.5" cy="8.5" r="1.5"/>
+                                <polyline points="21 15 16 10 5 21"/>
+                            </svg>
+                        </div>
+                        <span class="news-tag">Noticias</span>
+                    </div>
+                    <div class="news-content">
+                        <span class="news-date">15 Enero, 2025</span>
+                        <h3>Universidad Academia Global presenta nuevo centro de investigación en inteligencia artificial</h3>
+                        <p>La inversión de 5 millones de dólares posicionará a la universidad como líder en investigación tecnológica.</p>
+                        <a href="#" class="news-link">Leer más →</a>
+                    </div>
+                </article>
+                <article class="news-card">
+                    <div class="news-content">
+                        <span class="news-date">12 Enero, 2025</span>
+                        <h3>Abren inscripciones para el programa de intercambio internacional 2025</h3>
+                        <a href="#" class="news-link">Leer más →</a>
+                    </div>
+                </article>
+                <article class="news-card">
+                    <div class="news-content">
+                        <span class="news-date">10 Enero, 2025</span>
+                        <h3>Estudiantes de Ingeniería ganan competencia nacional de robótica</h3>
+                        <a href="#" class="news-link">Leer más →</a>
+                    </div>
+                </article>
+                <article class="news-card">
+                    <div class="news-content">
+                        <span class="news-date">08 Enero, 2025</span>
+                        <h3>Conferencia magistral: El futuro de la educación en la era digital</h3>
+                        <a href="#" class="news-link">Leer más →</a>
+                    </div>
+                </article>
+            </div>
+            <div class="events-section">
+                <h3>Próximos Eventos</h3>
+                <div class="events-list">
+                    <div class="event">
+                        <div class="event-date">
+                            <span class="day">20</span>
+                            <span class="month">Ene</span>
+                        </div>
+                        <div class="event-info">
+                            <h4>Feria de Carreras 2025</h4>
+                            <p>10:00 AM - Campus Principal</p>
+                        </div>
+                    </div>
+                    <div class="event">
+                        <div class="event-date">
+                            <span class="day">25</span>
+                            <span class="month">Ene</span>
+                        </div>
+                        <div class="event-info">
+                            <h4>Charla: Oportunidades de Becas</h4>
+                            <p>2:00 PM - Auditorio Central</p>
+                        </div>
+                    </div>
+                    <div class="event">
+                        <div class="event-date">
+                            <span class="day">01</span>
+                            <span class="month">Feb</span>
+                        </div>
+                        <div class="event-info">
+                            <h4>Inicio de Clases - Período 2025</h4>
+                            <p>8:00 AM - Todas las sedes</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contacto">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <span class="section-tag">Contacto</span>
+                    <h2 class="section-title">Comunícate con Nosotros</h2>
+                    <p>¿Tienes preguntas sobre nuestros programas o el proceso de admisión? Estamos aquí para ayudarte.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                    <circle cx="12" cy="10" r="3"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Dirección</h4>
+                                <p>Avenida Universidad 1234<br>Ciudad Universitaria, CP 12345</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Teléfono</h4>
+                                <p>+1 (555) 123-4567<br>+1 (555) 987-6543</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                    <polyline points="22,6 12,13 2,6"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>info@academiaglobal.edu<br>admisiones@academiaglobal.edu</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                                <rect x="2" y="9" width="4" height="12"/>
+                                <circle cx="4" cy="4" r="2"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <h3>Envíanos un Mensaje</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Nombre Completo</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Teléfono</label>
+                                <input type="tel" id="phone" name="phone">
+                            </div>
+                            <div class="form-group">
+                                <label for="program">Programa de Interés</label>
+                                <select id="program" name="program">
+                                    <option value="">Seleccionar...</option>
+                                    <option value="pregrado">Pregrado</option>
+                                    <option value="posgrado">Posgrado</option>
+                                    <option value="educacion-continua">Educación Continua</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Mensaje</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="#" class="logo">
+                        <div class="logo-icon">AG</div>
+                        <div class="logo-text">
+                            <span class="logo-title">Academia Global</span>
+                            <span class="logo-subtitle">Universidad</span>
+                        </div>
+                    </a>
+                    <p>Comprometidos con la excelencia académica y la formación de líderes para el futuro.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul class="footer-links">
+                        <li><a href="#admision">Admisión</a></li>
+                        <li><a href="#programas">Programas Académicos</a></li>
+                        <li><a href="#investigación">Investigación</a></li>
+                        <li><a href="#">Biblioteca</a></li>
+                        <li><a href="#">Calendario Académico</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Admisión</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Proceso de Admisión</a></li>
+                        <li><a href="#">Becas y Financiamiento</a></li>
+                        <li><a href="#">Calculadora de Costos</a></li>
+                        <li><a href="#">Visitanos</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contacto</h4>
+                    <ul class="footer-contact">
+                        <li>Avenida Universidad 1234</li>
+                        <li>Ciudad Universitaria</li>
+                        <li>+1 (555) 123-4567</li>
+                        <li>info@academiaglobal.edu</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Universidad Academia Global. Todos los derechos reservados.</p>
+                <div class="footer-legal">
+                    <a href="#">Política de Privacidad</a>
+                    <a href="#">Términos de Uso</a>
+                    <a href="#">Accesibilidad</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Volver arriba">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="18 15 12 9 6 15"/>
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
